@@ -14,7 +14,7 @@
 
 void delay_ms(uint32_t ms) {
     // Set reload value for 1ms (8000 ticks at 8MHz)
-    SYST_RVR = 7000 - 1;
+    SYST_RVR = 8000 - 1;
     SYST_CVR = 0;             // Clear current value
     SYST_CSR = 0x5;           // Enable SysTick, use processor clock (CLKSOURCE=1, ENABLE=1)
 
